@@ -139,13 +139,13 @@ We thank the reviewer but a new field trial with our own hardware is beyond the 
 We added MUSIC as a subspace-based DOA reference evaluated on the same paired samples. We also explain why learned DOA methods (DOA-Net, SS-CNN, transformer estimators) are discussed but not re-evaluated: they require different inputs (phase spectra / spatial pseudo-spectra) and separate training budgets, so a direct comparison would not be like-for-like. MUSIC is presented as a diagnostic comparison and its superior accuracy under the ideal narrowband single-source assumption is reported honestly.
 
 **R3-4. Figure 2 text-to-plot proportions improper.**
-We adjusted the subplot width/height in Fig. 2 for balanced proportions; no data or curves were changed.
+We adjusted the subplot width/height of the SNR panel (Fig. 2 in the original submission, now Fig. 3 in the revised manuscript) for balanced proportions; no data or curves were changed.
 
 ---
 
 ## English language and figures
 
-All three reviewers flagged figures and tables. We redrew the architecture and geometry figures, adjusted Fig. 2, added the paired-benchmark and per-flight tables, and carefully checked all captions and numerical consistency. The manuscript was proofread for English; remaining language polish will be handled during production.
+All three reviewers flagged figures and tables. We redrew the architecture and geometry figures, adjusted the SNR panel proportions (Fig. 2 in the original submission, now Fig. 3), added the paired-benchmark and per-flight tables, and carefully checked all captions and numerical consistency. The manuscript was proofread for English; remaining language polish will be handled during production.
 
 ---
 
