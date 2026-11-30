@@ -375,12 +375,14 @@ _NORM_MAP = {
     "’": "'", "‘": "'",        # curly single quotes -> ASCII
     "“": '"', "”": '"',
     "∗": "*",                    # math asterisk operator (from $\gamma^*$)
+    "◦": "°",                    # \circ glyph in PDF text layer -> degree sign
 }
 
 _MATH_UNICODE = {
     "\\lambda": "λ", "\\gamma": "γ", "\\alpha": "α", "\\beta": "β",
     "\\mu": "μ", "\\sigma": "σ", "\\pi": "π", "\\theta": "θ",
     "\\Delta": "Δ", "\\Sigma": "Σ", "\\times": "×", "\\cdot": "·",
+    "\\ell": "l",                 # PDF text layer renders \ell as a plain l
 }
 
 
